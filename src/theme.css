@@ -1,0 +1,153 @@
+.root-pane {
+    -fx-background-color: #FFFFFF;
+}
+
+.cpu-reg-rect {
+    -fx-fill: #5EC2D6;
+    -fx-stroke: #1E293B;
+}
+
+.ram-reg-rect {
+    -fx-fill: #A78BFA;
+    -fx-stroke: #1E293B;
+}
+
+.diagram-outline {
+    -fx-stroke: #1E293B;
+}
+
+.toolbar-divider {
+    -fx-stroke: #CBD5E1;
+}
+
+.theme-btn {
+    -fx-background-color: #F1F5F9;
+    -fx-text-fill: #1E293B;
+    -fx-border-color: #CBD5E1;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+}
+
+.theme-btn:hover {
+    -fx-background-color: #E2E8F0;
+}
+
+.link-btn {
+    -fx-background-color: transparent;
+    -fx-text-fill: #2563EB;
+}
+
+/* Dark Theme Overrides */
+.dark-theme.root-pane {
+    -fx-background-color: #0F172A;
+}
+
+.dark-theme .label {
+    -fx-text-fill: #E2E8F0;
+}
+
+.dark-theme .button {
+    -fx-text-fill: #E2E8F0;
+}
+
+.dark-theme .cpu-reg-rect {
+    -fx-fill: #0E7490;
+    -fx-stroke: #94A3B8;
+}
+
+.dark-theme .ram-reg-rect {
+    -fx-fill: #4338CA;
+    -fx-stroke: #94A3B8;
+}
+
+.dark-theme .diagram-outline {
+    -fx-stroke: #94A3B8;
+}
+
+.dark-theme .toolbar-divider {
+    -fx-stroke: #334155;
+}
+
+.dark-theme .reg-value-label {
+    -fx-text-fill: #F8FAFC;
+}
+
+.dark-theme .flag-label {
+    -fx-text-fill: #F8FAFC;
+}
+
+.dark-theme .slider .axis {
+    -fx-tick-label-fill: #CBD5E1;
+}
+
+.dark-theme .slider .track {
+    -fx-background-color: #334155;
+}
+
+.dark-theme .slider .thumb {
+    -fx-background-color: #38BDF8;
+}
+
+.dark-theme .theme-btn {
+    -fx-background-color: #1E293B;
+    -fx-text-fill: #F8FAFC;
+    -fx-border-color: #475569;
+}
+
+.dark-theme .theme-btn:hover {
+    -fx-background-color: #334155;
+}
+
+.dark-theme .choice-box {
+    -fx-background-color: #1E293B;
+    -fx-mark-color: #E2E8F0;
+    -fx-border-color: #475569;
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
+}
+
+.dark-theme .choice-box .label {
+    -fx-text-fill: #E2E8F0;
+}
+
+.dark-theme .choice-box .context-menu {
+    -fx-background-color: #1E293B;
+}
+
+.dark-theme .choice-box .menu-item:focused {
+    -fx-background-color: #334155;
+}
+
+.dark-theme .action-btn {
+    -fx-background-color: #1E293B;
+    -fx-text-fill: #E2E8F0;
+    -fx-border-color: #475569;
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
+}
+
+.dark-theme .primary-btn {
+    -fx-background-color: #2563EB;
+    -fx-text-fill: #FFFFFF;
+    -fx-background-radius: 4;
+}
+
+.dark-theme .tool-bar {
+    -fx-background-color: #1E293B;
+}
+
+.dark-theme .text-area {
+    -fx-text-fill: #E2E8F0;
+    -fx-control-inner-background: #0F172A;
+}
+
+.dark-theme .text-area .content {
+    -fx-background-color: #0F172A;
+}
+
+.dark-theme .link-btn {
+    -fx-text-fill: #60A5FA;
+}

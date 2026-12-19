@@ -1,0 +1,18 @@
+# Build outputs
+/build/
+/dist/
+/out/
+*.class
+
+# IDE & project files
+/.idea/
+*.iml
+/nbproject/
+/build.xml
+/manifest.mf
+/src/META-INF/
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
